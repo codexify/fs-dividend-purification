@@ -50,7 +50,7 @@ def _extract_text_only_rows(pdf) -> tuple[dict, list]:
 
             # The PDF intentionally has no final status for these companies.
             match = re.match(
-                r'^\d+(?:\s+\d+)?\s+([A-Z0-9]+)\s+(.+?)\s+Compliant\s+'
+                r'^\d+(?:\s+\d+)?\s*([A-Z][A-Z0-9]*)\s+(.+?)\s+Compliant\s+'
                 r'As no recent (?:financial|Shariah certificate) .*'
                 r'no shariah opinion is drawn$',
                 line,
@@ -94,6 +94,7 @@ def parse_purification_pdf(pdf_path: str) -> list:
     seen_tickers = set()
     fmt = None  # detected on first header row
 
+    rated = False
     with pdfplumber.open(pdf_path) as pdf:
         text_statuses, text_only_rows = _extract_text_only_rows(pdf)
 
@@ -109,6 +110,7 @@ def parse_purification_pdf(pdf_path: str) -> list:
                 # Detect/re-confirm format from header rows
                 if row[1] and str(row[1]).strip() == "Ticker":
                     fmt = _detect_format(row)
+                    rated |= fmt == 'new' and len(row) == 12 and 'Rating' in row
                     continue
 
                 # Ignore front matter until a real screening table header is found.
@@ -167,8 +169,15 @@ def parse_purification_pdf(pdf_path: str) -> list:
                     "shariahStatus":     status_clean  # Includes "No Shariah Opinion" when PSX gives no opinion
                 })
 
+                if rated:
+                    rates[-1]["shariahRating"] = row[11].strip() if row[11] else None
+                    rates[-1]["indexConstituent"] = status_clean == "Compliant"
+
         for row in text_only_rows:
             if row["ticker"] not in seen_tickers:
+                if rated:
+                    row["shariahRating"] = None
+                    row["indexConstituent"] = False
                 rates.append(row)
                 seen_tickers.add(row["ticker"])
 

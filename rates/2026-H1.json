@@ -1,0 +1,4401 @@
+{
+  "period": "2026-H1",
+  "validFrom": "2026-01-01",
+  "validTo": "2026-06-30",
+  "parsedOn": "2026-12-04",
+  "totalStocks": 549,
+  "rates": [
+    {
+      "ticker": "AABS",
+      "company": "Al-Abbas Sugar Mills Ltd *",
+      "purificationRatio": 4.79,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AASM",
+      "company": "Al-Abid Silk Mills Limited",
+      "purificationRatio": 3.78,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AATM",
+      "company": "Ali Asghar Textile Mills Limited",
+      "purificationRatio": 49.24,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ABOT",
+      "company": "Abbott Laboratories (Pakistan) Ltd *",
+      "purificationRatio": 1.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ACPL",
+      "company": "Attock Cement Pakistan Ltd",
+      "purificationRatio": 0.4,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ADAMS",
+      "company": "Adam Sugar Mills Ltd *",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ADMM",
+      "company": "Artistic Denim Mills Ltd",
+      "purificationRatio": 0.07,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AGHA",
+      "company": "Agha Steel Ind. Ltd",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AGIL",
+      "company": "Agriauto Industries Ltd",
+      "purificationRatio": 0.1,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AGL",
+      "company": "Agritech Limited *",
+      "purificationRatio": 2.15,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AGP",
+      "company": "AGP Limited *",
+      "purificationRatio": 0.19,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AGSML",
+      "company": "Abdullah Shah Ghazi Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AGTL",
+      "company": "Al-Ghazi Tractors Ltd *",
+      "purificationRatio": 0.36,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AHCL",
+      "company": "Arif Habib Corporation Ltd",
+      "purificationRatio": 17.69,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AHTM",
+      "company": "Ahmad Hassan Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AIRLINK",
+      "company": "Air Link Communication Limited",
+      "purificationRatio": 0.33,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AKDHL",
+      "company": "AKD Hospitality Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AKGL",
+      "company": "Al-Khair Gadoon Ltd",
+      "purificationRatio": 0.7,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ALNRS",
+      "company": "Al-Noor Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ALTN",
+      "company": "Altern Energy Ltd",
+      "purificationRatio": 56.35,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AMTEX",
+      "company": "Amtex Limited",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ANL",
+      "company": "Azgard Nine Ltd",
+      "purificationRatio": 0.83,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ANSM",
+      "company": "Ansari Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ANTM",
+      "company": "AN Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "APL",
+      "company": "Attock Petroleum Ltd",
+      "purificationRatio": 0.86,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ARCTM",
+      "company": "Arctic Textile Mills Limited",
+      "purificationRatio": 0.06,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ARMG",
+      "company": "ARM Green Industries Ltd",
+      "purificationRatio": 92.3,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ARPL",
+      "company": "Archroma Pakistan Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ARUJ",
+      "company": "Aruj Industries Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ASC",
+      "company": "Al Shaheer Corporation Ltd ^",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ASHT",
+      "company": "Ashfaq Textile Mills Ltd",
+      "purificationRatio": 0.16,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ASL",
+      "company": "Aisha Steel Mills Ltd",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ASTL",
+      "company": "Amreli Steels Ltd",
+      "purificationRatio": 0.78,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ASTM",
+      "company": "Asim Textile Mills Ltd",
+      "purificationRatio": 0.23,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ATBA",
+      "company": "Atlas Battery Ltd",
+      "purificationRatio": 0.57,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ATLH",
+      "company": "Atlas Honda Ltd",
+      "purificationRatio": 1.33,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ATRL",
+      "company": "Attock Refinery Ltd",
+      "purificationRatio": 1.47,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AVN",
+      "company": "Avanceon Limited *",
+      "purificationRatio": 0.22,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "AWTX",
+      "company": "Allawasaya Tex. & Finishing Mills Ltd",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BAFS",
+      "company": "Baba Farid Sugar Mills Ltd *",
+      "purificationRatio": 0.99,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BAPL",
+      "company": "Bawany Air Products Ltd",
+      "purificationRatio": 65.11,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BATA",
+      "company": "Bata Pakistan Ltd *",
+      "purificationRatio": 0.06,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BBFL",
+      "company": "Big Bird Foods Limited",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BCL",
+      "company": "Bolan Castings Ltd",
+      "purificationRatio": 0.24,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BECO",
+      "company": "Beco Steel Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BELA",
+      "company": "Bela Automotives Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BERG",
+      "company": "Berger Paints Pakistan Ltd",
+      "purificationRatio": 0.32,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BFAGRO",
+      "company": "Barkat Frisian Agro Limited",
+      "purificationRatio": 0.08,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BFBIO",
+      "company": "BF Biosciences Limited",
+      "purificationRatio": 0.97,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BGL",
+      "company": "Baluchistan Glass Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BHAT",
+      "company": "Bhanero Textile Mills Ltd",
+      "purificationRatio": 0.27,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BIFO",
+      "company": "Biafo Industries Ltd",
+      "purificationRatio": 0.5,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BLUEX",
+      "company": "Blue-Ex Limited ##",
+      "purificationRatio": 0.28,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BNL",
+      "company": "Bunnys Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BNWM",
+      "company": "Bannu Woollen Mills Ltd",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BPL",
+      "company": "Burshane LPG (Pakistan) Ltd",
+      "purificationRatio": 0.12,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BRRG",
+      "company": "B.R.R Guardian Limited",
+      "purificationRatio": 7.34,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BTL",
+      "company": "Blessed Textiles Ltd",
+      "purificationRatio": 0.18,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BUXL",
+      "company": "Buxly Paints Ltd",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BWCL",
+      "company": "Bestway Cement Ltd",
+      "purificationRatio": 7.79,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BWHL",
+      "company": "Baluchistan Wheels Ltd",
+      "purificationRatio": 0.271,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CCM",
+      "company": "Crescent Cotton Mills Ltd",
+      "purificationRatio": 0.81,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CEPB",
+      "company": "Century Paper & Board Mills Ltd",
+      "purificationRatio": 0.19,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CFL",
+      "company": "Crescent Fibres Ltd",
+      "purificationRatio": 0.06,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CHAS",
+      "company": "Chashma Sugar Mills Ltd *",
+      "purificationRatio": 0.24,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CHBL",
+      "company": "Chenab Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CHCC",
+      "company": "Cherat Cement Company Ltd",
+      "purificationRatio": 1.6,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CJPL",
+      "company": "Crescent Jute Products Ltd",
+      "purificationRatio": 100.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CLOV",
+      "company": "Clover Pakistan Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CLVL",
+      "company": "Cordoba Logistics & Ventures Ltd",
+      "purificationRatio": 28.6,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CNERGY",
+      "company": "Cnergyico PK Limited",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "COLG",
+      "company": "Colgate-Palmolive (Pakistan) Ltd",
+      "purificationRatio": 1.26,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CPHL",
+      "company": "Citi Pharma Ltd.",
+      "purificationRatio": 0.64,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CPPL",
+      "company": "Cherat Packaging Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CRTM",
+      "company": "The Crescent Textile Mills Ltd",
+      "purificationRatio": 0.16,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CSAP",
+      "company": "Crescent Steel & Allied Products Ltd",
+      "purificationRatio": 1.27,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "CTM",
+      "company": "Colony Textile Mills Ltd",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CWHC",
+      "company": "Crestwell Healthcare Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DAAG",
+      "company": "Data Agro Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DADX",
+      "company": "Dadex Eternit Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DBCI",
+      "company": "Dadabhoy Cement Industries Limited",
+      "purificationRatio": 100.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DBSL",
+      "company": "Dadabhoy Sack Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DCL",
+      "company": "Dewan Cement Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DCR",
+      "company": "Dolmen City REIT",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DCTL",
+      "company": "Dadabhoy Construction Technology Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DFML",
+      "company": "Dewan Farooque Motors Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DFSM",
+      "company": "Dewan Farooque Spinning Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DGKC",
+      "company": "D.G. Khan Cement Company Ltd",
+      "purificationRatio": 3.62,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DIIL",
+      "company": "Diamond Industries Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DINT",
+      "company": "Din Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DLL",
+      "company": "Dawood Lawrencepur Limited *",
+      "purificationRatio": 19.07,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DMC",
+      "company": "D.M. Corporation Ltd.",
+      "purificationRatio": 3.94,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DNCC",
+      "company": "Dandot Cement Company Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DOL",
+      "company": "Descon Oxychem Ltd",
+      "purificationRatio": 1.33,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "DSFL",
+      "company": "Dewan Salman Fibre Ltd",
+      "purificationRatio": 54.17,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DSIL",
+      "company": "D.S. Industries Ltd",
+      "purificationRatio": 88.94,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DSL",
+      "company": "Dost Steels Ltd",
+      "purificationRatio": 78.85,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DWAE",
+      "company": "Dewan Automotive Engineering Ltd",
+      "purificationRatio": 0.3,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DWSM",
+      "company": "Dewan Sugar Mills Ltd *",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DWTM",
+      "company": "Dewan Textile Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DYNO",
+      "company": "Dynea Pakistan Ltd",
+      "purificationRatio": 0.49,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ECOP",
+      "company": "Ecopack Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "EFERT",
+      "company": "Engro Fertilizers Ltd *",
+      "purificationRatio": 0.96,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ELCM",
+      "company": "Elahi Cotton Mills Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ELSM",
+      "company": "Ellcot Spinning Mills Ltd",
+      "purificationRatio": 0.13,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "EMCO",
+      "company": "Emco Industries Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ENGROH",
+      "company": "Engro Holdings Ltd *",
+      "purificationRatio": 1.28,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "EPCL",
+      "company": "Engro Polymer & Chemicals Ltd *",
+      "purificationRatio": 1.31,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "EPQL",
+      "company": "Engro Powergen Qadirpur Ltd *",
+      "purificationRatio": 2.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "EXIDE",
+      "company": "Exide Pakistan Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FASM",
+      "company": "Faisal Spinning Mills Ltd",
+      "purificationRatio": 0.24,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FATIMA",
+      "company": "Fatima Fertilizer Company Ltd *",
+      "purificationRatio": 0.69,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FCCL",
+      "company": "Fauji Cement Company Ltd",
+      "purificationRatio": 0.33,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FCEL",
+      "company": "First Capital Equities Ltd",
+      "purificationRatio": 100.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FCEPL",
+      "company": "Frieslandcampina Engro Pakistan Limited *",
+      "purificationRatio": 0.1,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FCL",
+      "company": "Fast Cables Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FDPL",
+      "company": "First Dawood Properties Limited",
+      "purificationRatio": 48.94,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FECTC",
+      "company": "Fecto Cement Ltd",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FEROZ",
+      "company": "Ferozsons Laboratories Ltd",
+      "purificationRatio": 0.53,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FFC",
+      "company": "Fauji Fertilizer Company Ltd * ^^",
+      "purificationRatio": 4.63,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FFL",
+      "company": "Fauji Foods Ltd *",
+      "purificationRatio": 0.69,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FIL",
+      "company": "Fateh Industries Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FLYNG",
+      "company": "Flying Cement Company Ltd",
+      "purificationRatio": 0.18,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FML",
+      "company": "Feroze1888 Mills Ltd",
+      "purificationRatio": 0.43,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FRCL",
+      "company": "Frontier Ceramics Ltd",
+      "purificationRatio": 1.43,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FRSM",
+      "company": "Faran Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FSWL",
+      "company": "Fateh Sports Wear Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FZCM",
+      "company": "Fazal Cloth Mills Ltd",
+      "purificationRatio": 0.11,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GADT",
+      "company": "Gadoon Textile Mills Ltd",
+      "purificationRatio": 0.14,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GAL",
+      "company": "Ghandhara Automobiles Ltd",
+      "purificationRatio": 0.38,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GAMON",
+      "company": "Gammon Pakistan Ltd",
+      "purificationRatio": 3.86,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GATI",
+      "company": "Gatron (Industries) Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GATM",
+      "company": "Gul Ahmed Textile Mills Ltd",
+      "purificationRatio": 0.9,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GCIL",
+      "company": "Ghani Chemical Industries Ltd",
+      "purificationRatio": 2.7,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GCWL",
+      "company": "Ghani Chemworld Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GDL",
+      "company": "Ghani Dairies Limited ^",
+      "purificationRatio": 0.21,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GEMMEL",
+      "company": "Mughal Energy Ltd(GEM)",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GEMNETS",
+      "company": "Nets International Communication Limited",
+      "purificationRatio": 4.57,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GEMPACRA",
+      "company": "The Pakistan Credit Rating Agency Ltd ##",
+      "purificationRatio": 2.32,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GEMPAPL",
+      "company": "Pak Agro Packaging Ltd(GEM)",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GFIL",
+      "company": "Ghazi Fabrics International Ltd ^",
+      "purificationRatio": 0.52,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GGGL",
+      "company": "Ghani Global Glass Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GGL",
+      "company": "Ghani Global Holdings Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GHGL",
+      "company": "Ghani Glass Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GHNI",
+      "company": "Ghandhara Industries Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GIL",
+      "company": "Good Luck Industries Ltd.",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GLAXO",
+      "company": "GlaxoSmithKline Pakistan Ltd *",
+      "purificationRatio": 1.11,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GLOT",
+      "company": "Globe Textile Mills Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GOC",
+      "company": "GOC (Pak) Ltd.",
+      "purificationRatio": 0.29,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GSPM",
+      "company": "Gulshan Spinning Mills Limited",
+      "purificationRatio": 91.61,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GTYR",
+      "company": "Ghandhara Tyre & Rubber Company Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GUSM",
+      "company": "Gulistan Spinning Mills Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GUTM",
+      "company": "Gulistan Textile Mills Limited",
+      "purificationRatio": 1.52,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GVGL",
+      "company": "Ghani Value Glass Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GWLC",
+      "company": "Gharibwal Cement Ltd",
+      "purificationRatio": 0.91,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HABSM",
+      "company": "Habib Sugar Mills Ltd *",
+      "purificationRatio": 32.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HAEL",
+      "company": "Hala Enterprises Ltd",
+      "purificationRatio": 0.16,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HAFL",
+      "company": "Hafiz Limited",
+      "purificationRatio": 5.83,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HALEON",
+      "company": "Haleon Pakistan Ltd *",
+      "purificationRatio": 1.53,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HASCOL",
+      "company": "Hascol Petroleum Ltd *",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HATM",
+      "company": "Hamid Textile Mills Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HCAR",
+      "company": "Honda Atlas Cars (Pakistan) Ltd",
+      "purificationRatio": 0.26,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HINO",
+      "company": "Hinopak Motors Ltd",
+      "purificationRatio": 0.74,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HINOON",
+      "company": "Highnoon Laboratories Ltd *",
+      "purificationRatio": 0.63,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HMIM",
+      "company": "Haji Mohammad Ismail Mills Ltd",
+      "purificationRatio": 100.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HPL",
+      "company": "Hoechst Pakistan Ltd *",
+      "purificationRatio": 0.91,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HRPL",
+      "company": "Habib Rice Product Ltd.",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HTL",
+      "company": "Hi-Tech Lubricants Ltd",
+      "purificationRatio": 0.06,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HUBC",
+      "company": "The Hub Power Company Ltd #",
+      "purificationRatio": 7.79,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "HUSI",
+      "company": "Husein Industries Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HWQS",
+      "company": "Haseeb Waqas Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "IBFL",
+      "company": "Ibrahim Fibres Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "IBLHL",
+      "company": "IBL HealthCare Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ICCI",
+      "company": "ICC Industries Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ICL",
+      "company": "Ittehad Chemicals Limted",
+      "purificationRatio": 0.09,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "IDEAL",
+      "company": "Ideal Dynamics Ltd",
+      "purificationRatio": 0.15,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "IDRT",
+      "company": "Idrees Textile Mills Ltd *",
+      "purificationRatio": 0.33,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "IDYM",
+      "company": "Indus Dyeing & Manufacturing Co. Ltd",
+      "purificationRatio": 0.82,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ILP",
+      "company": "Interloop Limited",
+      "purificationRatio": 1.32,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "IMAGE",
+      "company": "Image Pakistan Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "INDU",
+      "company": "Indus Motor Company Ltd",
+      "purificationRatio": 2.4,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "INIL",
+      "company": "International Industries Ltd",
+      "purificationRatio": 0.09,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "INKL",
+      "company": "International Knitwear Ltd",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "IPAK",
+      "company": "International Packaging Films Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "IREIT",
+      "company": "Image REIT",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ISIL",
+      "company": "Ismail Industries Ltd",
+      "purificationRatio": 1.1,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ISL",
+      "company": "International Steels Ltd",
+      "purificationRatio": 0.07,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ITANZ",
+      "company": "iTANZ Technologies Ltd",
+      "purificationRatio": 0.28,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ITTEFAQ",
+      "company": "Ittefaq Iron Industries Ltd",
+      "purificationRatio": 0.3,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "JATM",
+      "company": "J.A. Textile Mills Ltd",
+      "purificationRatio": 0.14,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "JDMT",
+      "company": "Janana De Malucho Textile Mills Ltd",
+      "purificationRatio": 0.16,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "JDWS",
+      "company": "JDW Sugar Mills Ltd *",
+      "purificationRatio": 8.85,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JKSM",
+      "company": "J.K. Spinning Mills Ltd",
+      "purificationRatio": 0.14,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSML",
+      "company": "Jauharabad Sugar Mills Ltd *",
+      "purificationRatio": 0.08,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "JUBS",
+      "company": "Jubilee Spinning & Weaving Mills Ltd.",
+      "purificationRatio": 0.21,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "JVDC",
+      "company": "Javedan Corporation Ltd",
+      "purificationRatio": 0.82,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KAPCO",
+      "company": "Kot Addu Power Company Ltd",
+      "purificationRatio": 10.87,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KCL",
+      "company": "Karam Ceramics Ltd",
+      "purificationRatio": 0.12,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KHYT",
+      "company": "Khyber Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KML",
+      "company": "Kohinoor Mills Ltd",
+      "purificationRatio": 0.14,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KOHC",
+      "company": "Kohat Cement Company Ltd",
+      "purificationRatio": 5.91,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KOHE",
+      "company": "Kohinoor Energy Ltd",
+      "purificationRatio": 1.45,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KOHP",
+      "company": "Kohinoor Power Company Ltd",
+      "purificationRatio": 10.16,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KOHTM",
+      "company": "Kohat Textile Mills Limited",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KOIL",
+      "company": "Kohinoor Industries Ltd",
+      "purificationRatio": 24.03,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KOSM",
+      "company": "Kohinoor Spinning Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KPUS",
+      "company": "Khairpur Sugar Mills Ltd *",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KSBP",
+      "company": "KSB Pumps Company Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KSTM",
+      "company": "Khalid Siraj Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "KTML",
+      "company": "Kohinoor Textile Mills Ltd",
+      "purificationRatio": 3.5,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LCI",
+      "company": "Lucky Core Industries Ltd",
+      "purificationRatio": 0.24,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LEUL",
+      "company": "Leather Up Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LIVEN",
+      "company": "Liven Pharma Limited",
+      "purificationRatio": 1.08,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LOADS",
+      "company": "Loads Limited",
+      "purificationRatio": 0.13,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LOTCHEM",
+      "company": "Lotte Chemical Pakistan Ltd *",
+      "purificationRatio": 0.41,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LPGL",
+      "company": "Leiner Pak Gelatine Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "LPL",
+      "company": "Lalpir Power Ltd *",
+      "purificationRatio": 1.42,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "LSECL",
+      "company": "LSE Capital Ltd.",
+      "purificationRatio": 53.07,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "LUCK",
+      "company": "Lucky Cement Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MACFL",
+      "company": "MACPAC Films Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MACTER",
+      "company": "Macter International Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MARI",
+      "company": "Mari Energies Ltd",
+      "purificationRatio": 2.79,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MEHT",
+      "company": "Mehmood Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MERIT",
+      "company": "Merit Packaging Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MFFL",
+      "company": "Mitchells Fruit Farms Ltd",
+      "purificationRatio": 0.2,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MFL",
+      "company": "Matco Foods Ltd",
+      "purificationRatio": 0.15,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MIRKS",
+      "company": "Mirpurkhas Sugar Mills Ltd *",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MLCF",
+      "company": "Maple Leaf Cement Factory Ltd",
+      "purificationRatio": 0.63,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MQTM",
+      "company": "Maqbool Textile Mills Ltd *",
+      "purificationRatio": 0.13,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MRNS",
+      "company": "Mehran Sugar Mills Ltd *",
+      "purificationRatio": 0.43,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MSCL",
+      "company": "Metropolitan Steel Corporation Ltd",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MSOT",
+      "company": "Masood Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MTL",
+      "company": "Millat Tractors Ltd",
+      "purificationRatio": 0.16,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MUBT",
+      "company": "Mubarak Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MUGHAL",
+      "company": "Mughal Iron & Steel Industries Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MWMP",
+      "company": "Mandviwala Mauser Plastic Industries",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NAGC",
+      "company": "Nagina Cotton Mills Ltd",
+      "purificationRatio": 0.1,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NATF",
+      "company": "National Foods Ltd",
+      "purificationRatio": 1.58,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NATM",
+      "company": "Nadeem Textile Mills Ltd",
+      "purificationRatio": 0.68,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NCL",
+      "company": "Nishat Chunian Ltd",
+      "purificationRatio": 0.11,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NCML",
+      "company": "Nazir Cotton Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NCPL",
+      "company": "Nishat Chunian Power Ltd",
+      "purificationRatio": 4.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NESTLE",
+      "company": "Nestle Pakistan Ltd *",
+      "purificationRatio": 0.2,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NETSOL",
+      "company": "NetSol Technologies Ltd ##",
+      "purificationRatio": 0.35,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NICL",
+      "company": "Nimir Industrial Chemicals Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NML",
+      "company": "Nishat Mills Ltd",
+      "purificationRatio": 4.87,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NNAR",
+      "company": "Naya Nazimabad Apartment REIT",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NONS",
+      "company": "Noon Sugar Mills Ltd *",
+      "purificationRatio": 25.17,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NPL",
+      "company": "Nishat Power Limited",
+      "purificationRatio": 9.85,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NRL",
+      "company": "National Refinery Ltd",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NRSL",
+      "company": "Nimir Resins Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "NSRM",
+      "company": "The National Silk & Rayon Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "OBOY",
+      "company": "Oilboy Energy Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "OCTOPUS",
+      "company": "Octopus Digital Limited *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "OGDC",
+      "company": "Oil & Gas Development Company Ltd",
+      "purificationRatio": 4.04,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "OML",
+      "company": "Olympia Mills Ltd",
+      "purificationRatio": 0.22,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "OTSU",
+      "company": "Otsuka Pakistan Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PABC",
+      "company": "Pakistan Aluminium Beverage Cans Limited *",
+      "purificationRatio": 6.04,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PACE",
+      "company": "Pace (Pakistan) Ltd",
+      "purificationRatio": 0.28,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PAEL",
+      "company": "Pak Elektron Ltd *",
+      "purificationRatio": 0.07,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PAKD",
+      "company": "Pak Datacom Ltd ##",
+      "purificationRatio": 1.83,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PAKL",
+      "company": "Pak Leather Crafts Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PAKOXY",
+      "company": "Pakistan Oxygen Limited *",
+      "purificationRatio": 0.07,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PASL",
+      "company": "Pervez Ahmed Consultancy Services Ltd.",
+      "purificationRatio": 85.35,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PASM",
+      "company": "Paramount Spinning Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PCAL",
+      "company": "Pakistan Cables Ltd",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PECO",
+      "company": "Pakistan Engineering Company Ltd",
+      "purificationRatio": 2.22,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PHDL",
+      "company": "Pakistan Hotels Developers Ltd",
+      "purificationRatio": 99.16,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PIAHCLA",
+      "company": "PIA Holding Company Limited",
+      "purificationRatio": 1.04,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PIBTL",
+      "company": "Pakistan International Bulk Terminal",
+      "purificationRatio": 4.11,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PICT",
+      "company": "Pakistan International Container*",
+      "purificationRatio": 0.06,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PIOC",
+      "company": "Pioneer Cement Ltd",
+      "purificationRatio": 0.63,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PKGP",
+      "company": "Pakgen Power Ltd *",
+      "purificationRatio": 93.17,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PKGS",
+      "company": "Packages Limited *",
+      "purificationRatio": 0.19,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PMRS",
+      "company": "The Premier Sugar Mills *",
+      "purificationRatio": 26.95,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PNSC",
+      "company": "Pakistan National Shipping Corporation",
+      "purificationRatio": 7.24,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "POL",
+      "company": "Pakistan Oilfields Ltd",
+      "purificationRatio": 7.4,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "POML",
+      "company": "Punjab Oil Mills Ltd",
+      "purificationRatio": 0.18,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "POWER",
+      "company": "Power Cement Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PPL",
+      "company": "Pakistan Petroleum Limited",
+      "purificationRatio": 3.56,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PPP",
+      "company": "Pakistan Paper Products Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PPVC",
+      "company": "Pakistan PVC Ltd *",
+      "purificationRatio": 0.12,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PREMA",
+      "company": "At-Tahur Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PRET",
+      "company": "Premium Textile Mills Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PRL",
+      "company": "Pakistan Refinery Ltd",
+      "purificationRatio": 0.2,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PRWM",
+      "company": "Prosperity Weaving Mills Ltd",
+      "purificationRatio": 0.07,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PSO",
+      "company": "Pakistan State Oil Company Ltd",
+      "purificationRatio": 0.35,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PSX",
+      "company": "Pakistan Stock Exchange Ltd",
+      "purificationRatio": 42.74,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PSYL",
+      "company": "Pakistan Synthetics Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PTC",
+      "company": "Pakistan Telecommunication Company Ltd *",
+      "purificationRatio": 0.19,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PTL",
+      "company": "Panther Tyres Ltd.",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "QTECH",
+      "company": "Quantum Data Technologies Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "QUET",
+      "company": "Quetta Textile Mills Ltd",
+      "purificationRatio": 0.44,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "QUICE",
+      "company": "Quice Food Industries Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "REDCO",
+      "company": "Redco Textiles Ltd",
+      "purificationRatio": 0.06,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "REWM",
+      "company": "Reliance Weaving Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "RMPL",
+      "company": "Rafhan Maize Products Company Limited *",
+      "purificationRatio": 1.15,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "RPL",
+      "company": "Roshan Packages Ltd",
+      "purificationRatio": 0.21,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "RUBY",
+      "company": "Ruby Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "RUPL",
+      "company": "Rupali Polyester Ltd",
+      "purificationRatio": 0.11,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SAIF",
+      "company": "Saif Textile Mills Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SANE",
+      "company": "Salman Noman Enterprises Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SANSM",
+      "company": "Sanghar Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SAPT",
+      "company": "Sapphire Textile Mills Ltd",
+      "purificationRatio": 1.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SARC",
+      "company": "Sardar Chemical Industries Ltd",
+      "purificationRatio": 0.2,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SASML",
+      "company": "Sindh Abadgars Sugar Mills Ltd *",
+      "purificationRatio": 1.21,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SAZEW",
+      "company": "Sazgar Engineering Works Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SEARL",
+      "company": "The Searle Company Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SEL",
+      "company": "Sitara Energy Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SELECT",
+      "company": "Select Technologies Limited",
+      "purificationRatio": 0.53,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SEPL",
+      "company": "Security Papers Ltd",
+      "purificationRatio": 7.24,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SERT",
+      "company": "Service Industries Textiles Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SFL",
+      "company": "Sapphire Fibres Ltd",
+      "purificationRatio": 10.5,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SGABL",
+      "company": "SG.Allied Businesses Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SGF",
+      "company": "Service GlobalFootwear Ltd *",
+      "purificationRatio": 0.56,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SHCI",
+      "company": "Shaffi Chemical Industries Ltd",
+      "purificationRatio": 1.04,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SHCM",
+      "company": "Shadman Cotton Mills Ltd",
+      "purificationRatio": 0.13,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SHDT",
+      "company": "Shadab Textile Mills Ltd",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SHEZ",
+      "company": "Shezan International Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SHFA",
+      "company": "Shifa International Hospitals Ltd",
+      "purificationRatio": 0.17,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SHJS",
+      "company": "Shahtaj Sugar Mills Ltd *",
+      "purificationRatio": 0.22,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SHSML",
+      "company": "Shahmurad Sugar Mills Ltd *",
+      "purificationRatio": 0.11,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SIEM",
+      "company": "Siemens (Pakistan) Engineering ^",
+      "purificationRatio": 0.13,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SITC",
+      "company": "Sitara Chemical Industries Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SKRS",
+      "company": "Sakrand Sugar Mills Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SLGL",
+      "company": "Secure Logistics-Trax Group Ltd",
+      "purificationRatio": 0.3,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SLM",
+      "company": "Service Long March Tyres Limited",
+      "purificationRatio": 0.23,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SLYT",
+      "company": "Sally Textile Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SMCPL",
+      "company": "Safe Mix Concrete Ltd",
+      "purificationRatio": 0.07,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SML",
+      "company": "Shakarganj Limited *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SNAI",
+      "company": "Sana Industries Ltd",
+      "purificationRatio": 0.58,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SNGP",
+      "company": "Sui Northern Gas Pipelines Ltd ^",
+      "purificationRatio": 0.89,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SOYASUP",
+      "company": "Agro Processors & Atmospheric Gases Ltd",
+      "purificationRatio": 0.05,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SPAC2",
+      "company": "LSE SPAC-II Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SPCL",
+      "company": "Saudi Pak Consultancy Company Ltd",
+      "purificationRatio": 88.07,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SPEL",
+      "company": "SPEL Limited",
+      "purificationRatio": 0.72,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SPL",
+      "company": "Sitara Peroxide Ltd",
+      "purificationRatio": 0.08,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SPSL",
+      "company": "Sitara Petroleum Service Limited",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SPWL",
+      "company": "Saif Power Ltd *",
+      "purificationRatio": 8.68,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SRR",
+      "company": "Signature Residency REIT",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SRVI",
+      "company": "Service Industries Ltd *",
+      "purificationRatio": 0.27,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SSGC",
+      "company": "Sui Southern Gas Company Ltd ^",
+      "purificationRatio": 1.3,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SSML",
+      "company": "Saritow Spinning Mills Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SSOM",
+      "company": "S.S.Oil Mills Ltd",
+      "purificationRatio": 0.13,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "STCL",
+      "company": "Shabbir Tiles & Ceramics Ltd",
+      "purificationRatio": 0.04,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "STJT",
+      "company": "Shahtaj Textile Ltd",
+      "purificationRatio": 0.09,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "STL",
+      "company": "Supernet Technologies Limited",
+      "purificationRatio": 0.09,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "STML",
+      "company": "Shams Textile Mills Ltd",
+      "purificationRatio": 0.11,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "STPL",
+      "company": "Siddiqsons Tin Plate Ltd",
+      "purificationRatio": 0.32,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "STYLERS",
+      "company": "Stylers International Ltd",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SUHJ",
+      "company": "Suhail Jute Mills Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SURC",
+      "company": "Suraj Cotton Mills Ltd",
+      "purificationRatio": 0.24,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SUTM",
+      "company": "Sunrays Textile Mills Ltd",
+      "purificationRatio": 0.46,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SWL",
+      "company": "Standard Worldwide Ltd (Formerly, Standard Insurance Company Ltd) *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SYM",
+      "company": "Symmetry Group Limited",
+      "purificationRatio": 0.68,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SYS",
+      "company": "Systems Limited *",
+      "purificationRatio": 0.03,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SZTM",
+      "company": "Shahzad Textile Mills Ltd",
+      "purificationRatio": 0.1,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TATM",
+      "company": "Tata Textile Mills Ltd",
+      "purificationRatio": 1.83,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TBL",
+      "company": "Treet Battery Ltd.",
+      "purificationRatio": 0.83,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TCORP",
+      "company": "Tariq Corporation Ltd *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TELE",
+      "company": "Telecard Limited ##",
+      "purificationRatio": 0.54,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TGL",
+      "company": "Tariq Glass Industries Ltd",
+      "purificationRatio": 0.31,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "THALL",
+      "company": "Thal Limited",
+      "purificationRatio": 18.45,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "THCCL",
+      "company": "Thatta Cement Company Ltd",
+      "purificationRatio": 0.43,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TICL",
+      "company": "The Thal Industries Corporation Ltd *",
+      "purificationRatio": 0.44,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TISL",
+      "company": "Tasdeeq Information Services Limited *",
+      "purificationRatio": 0.14,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TOMCL",
+      "company": "The Organic Meat Company Ltd",
+      "purificationRatio": 0.12,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TOWL",
+      "company": "Towellers Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TPL",
+      "company": "TPL Corp Ltd",
+      "purificationRatio": 63.82,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TPLP",
+      "company": "TPL Properties Ltd",
+      "purificationRatio": 0.94,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TPLRF1",
+      "company": "TPL REIT Fund I *",
+      "purificationRatio": 2.12,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TPLT",
+      "company": "TPL Trakker Ltd",
+      "purificationRatio": 1.7,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TREET",
+      "company": "Treet Corporation Ltd",
+      "purificationRatio": 0.39,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TRG",
+      "company": "TRG Pakistan Ltd",
+      "purificationRatio": 100.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TRIPF",
+      "company": "Tri-Pack Films Ltd *",
+      "purificationRatio": 0.4,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TSML",
+      "company": "Tandlianwala Sugar Mills Ltd *",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TSPL",
+      "company": "Tri-Star Power Ltd",
+      "purificationRatio": 12.22,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UBDL",
+      "company": "United Brands Limited",
+      "purificationRatio": 0.25,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "UDLI",
+      "company": "UDL International Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "UDPL",
+      "company": "United Distributors Pakistan Ltd",
+      "purificationRatio": 0.74,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "UNITY",
+      "company": "Unity Foods Ltd *",
+      "purificationRatio": 0.79,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UPFL",
+      "company": "Unilever Pakistan Foods Ltd *",
+      "purificationRatio": 0.65,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WAFI",
+      "company": "Wafi Energy Pakistan Ltd *",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WAHDAT",
+      "company": "Wahdat Poultry Farm Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WAHN",
+      "company": "Wah Noble Chemicals Ltd",
+      "purificationRatio": 0.02,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WAVES",
+      "company": "Waves Corporation Limited *",
+      "purificationRatio": 2.36,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WAVESAPP",
+      "company": "Waves Home Appliances Limited *",
+      "purificationRatio": 0.26,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WTL",
+      "company": "Worldcall Telecom Ltd *",
+      "purificationRatio": 1.11,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "YOUW",
+      "company": "Yousaf Weaving Mills Ltd",
+      "purificationRatio": 0.39,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ZAHID",
+      "company": "Zahidjee Textile Mills Ltd",
+      "purificationRatio": 1.08,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ZAL",
+      "company": "Zarea Limited",
+      "purificationRatio": 3.14,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ZIL",
+      "company": "ZIL Limited *",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ZTL",
+      "company": "Zephyr Textiles Ltd",
+      "purificationRatio": 0.01,
+      "shariahStatus": "Compliant",
+      "shariahRating": "NR",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ZUMA",
+      "company": "Zuma Resources Limited",
+      "purificationRatio": 0.0,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": "N/A",
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BFMOD",
+      "company": "B.F. Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "BIPL",
+      "company": "BankIslami Pakistan Ltd **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FABL",
+      "company": "Faysal Bank Ltd **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FANM",
+      "company": "First Al-Noor Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FECM",
+      "company": "First Elite Capital Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FEM",
+      "company": "First Equity Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FFLM",
+      "company": "First Fidelity Leasing Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FHAM",
+      "company": "First Habib Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FIBLM",
+      "company": "First IBL Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FIMM",
+      "company": "First Imrooz Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FNBM",
+      "company": "First National Bank Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FPJM",
+      "company": "First Punjab Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FPRM",
+      "company": "First Paramount Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FTMM",
+      "company": "First Treet Manufacturing Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "FTSM",
+      "company": "First Tri-Star Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "GEMBCEM",
+      "company": "Burj Clean Energy Modaraba(GEM) **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "MEBL",
+      "company": "Meezan Bank Ltd **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "OLPM",
+      "company": "OLP Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "ORM",
+      "company": "Orient Rental Mod **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PAKQATAR",
+      "company": "Pak Qatar Family Takaful Limited **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PIM",
+      "company": "Popular Islamic Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "PQGTL",
+      "company": "Pak Qatar General Takaful Limited **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "SINDM",
+      "company": "Sindh Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "TRSM",
+      "company": "Trust Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "WASL",
+      "company": "Wasl Mobility Modaraba **",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": "★★★★★",
+      "indexConstituent": true
+    },
+    {
+      "ticker": "786",
+      "company": "786 Investments Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ABL",
+      "company": "Allied Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AGIC",
+      "company": "Askari General Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AHL",
+      "company": "Arif Habib Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AICL",
+      "company": "Adamjee Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AKBL",
+      "company": "Askari Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AKDSL",
+      "company": "AKD Securities Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ALAC",
+      "company": "Askari Life Assurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ALIFE",
+      "company": "Adamjee Life Assurance Company Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AMBL",
+      "company": "Apna Microfinance Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AMSL",
+      "company": "Al-Mal Securities & Services Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ARPAK",
+      "company": "Arpak International Investments Ltd.",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ASIC",
+      "company": "Asia Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ATIL",
+      "company": "Atlas Insurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BAFL",
+      "company": "Bank Alfalah Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BAHL",
+      "company": "Bank AL Habib Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BIIC",
+      "company": "Business & Industrial Insurance Company",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BML",
+      "company": "Bank Makramah Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BOK",
+      "company": "The Bank of Khyber",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "BOP",
+      "company": "The Bank of Punjab",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CENI",
+      "company": "Century Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "CSIL",
+      "company": "Crescent Star Insurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DEL",
+      "company": "Dawood Equities Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "EFUG",
+      "company": "EFU General Insurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "EFUL",
+      "company": "EFU Life Assurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ENGL",
+      "company": "English Leasing Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ESBL",
+      "company": "Escorts Investment Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "EWIC",
+      "company": "East West Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FCIBL",
+      "company": "First Credit and Investment Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FCSC",
+      "company": "First Capital Securities Corporation",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FNEL",
+      "company": "First National Equities Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GRR",
+      "company": "Globe Residency REIT",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "GRYL",
+      "company": "Grays Leasing Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HBL",
+      "company": "Habib Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HGFA",
+      "company": "HBL Growth Fund",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HICL",
+      "company": "Habib Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HIFA",
+      "company": "HBL Investment Fund",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HMB",
+      "company": "Habib Metropolitan Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HUMNL",
+      "company": "Hum Network Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ICIBL",
+      "company": "Invest Capital Investment Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "IGIHL",
+      "company": "IGI Holdings Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "IGIL",
+      "company": "IGI Life Insurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "IML",
+      "company": "Imperial Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "IMS",
+      "company": "Intermarket Securities Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "INMF",
+      "company": "Investec Mutual Fund Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JGICL",
+      "company": "Jubilee General Insurance Company Ltd.",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JLICL",
+      "company": "Jubilee Life Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSBL",
+      "company": "JS Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSCL",
+      "company": "Jahangir Siddiqui & Co. Ltd.",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSGCL",
+      "company": "JS Global Capital Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSIL",
+      "company": "JS Investments Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSRR",
+      "company": "JS Rental REIT",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KHTC",
+      "company": "Khyber Tobacco Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "LSEFSL",
+      "company": "LSE Financial Services Ltd.",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "LSEVL",
+      "company": "LSE Ventures Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MCB",
+      "company": "MCB Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MCBIM",
+      "company": "MCB Investment Management Ltd.",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MDTL",
+      "company": "Media Times Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MUREB",
+      "company": "Murree Brewery Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NBP",
+      "company": "National Bank of Pakistan",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NEXT",
+      "company": "Next Capital Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "OLPL",
+      "company": "OLP Financial Services Pakistan Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PAKRI",
+      "company": "Pakistan Reinsurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PAKT",
+      "company": "Pakistan Tobacco Company Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PGLC",
+      "company": "Pak-Gulf Leasing Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PICL",
+      "company": "Pakistan Industrial & Commercial Leasing",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PIL",
+      "company": "PICIC Insurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PINL",
+      "company": "Premier Insurance Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PKGI",
+      "company": "The Pakistan General Insurance Co. Ltd.",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PRIB",
+      "company": "Prudential Investment Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PRIC",
+      "company": "Progressive Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "RICL",
+      "company": "Reliance Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SBL",
+      "company": "Samba Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SCBPL",
+      "company": "Standard Chartered Bank (Pak) Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SHNI",
+      "company": "Shaheen Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SIBL",
+      "company": "Security Investment Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SLCL",
+      "company": "Security Leasing Corporation Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SLL",
+      "company": "SME Leasing Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SNBL",
+      "company": "Soneri Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SSIC",
+      "company": "Silver Star Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JAZZSURE",
+      "company": "JazzSure Insurance Limited (Formerly, TPL Insurance Ltd)",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TPLL",
+      "company": "TPL Life Insurance Limited",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TRIBL",
+      "company": "Trust Investment Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TSBL",
+      "company": "Trust Securities & Brokerage Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TSMF",
+      "company": "Tri-Star Mutual Fund Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UBL",
+      "company": "United Bank Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UNIC",
+      "company": "The United Insurance Company",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UVIC",
+      "company": "The Universal Insurance Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "NC by Nature",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AAL",
+      "company": "Agro Allianz Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ABSON",
+      "company": "Abson Industries Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ANNT",
+      "company": "Annoor Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "APOT",
+      "company": "Apollo Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "AZMT",
+      "company": "Azmat Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DKTM",
+      "company": "Dewan Khalid Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "DMTM",
+      "company": "Dewan Mushtaq Textile Mills Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FAEL",
+      "company": "Fatima Enterprises Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FTHM",
+      "company": "Fateh Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HADC",
+      "company": "Haydari Construction Company Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HAJT",
+      "company": "Hajra Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HIRAT",
+      "company": "Hira Textile Mills Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HKKT",
+      "company": "Hakkim Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "HSPI",
+      "company": "Huffaz Seamless Pipe Industries Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KAKL",
+      "company": "Kaiser Arts & Krafts Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "KEL",
+      "company": "K-Electric Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MFTM",
+      "company": "Mohammad Farooq Textile Mills Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MOHE",
+      "company": "Mohib Exports Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NAFL",
+      "company": "National Fibres Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NGLEL",
+      "company": "Ningbo Green Light Energy Ltd (Formerly, LSE SPAC-I Ltd)",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NINA",
+      "company": "Nina Industries Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NMFL",
+      "company": "Nirala MSR Foods Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PIAHCLB",
+      "company": "PIA Holding Company LimitedB",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "PSEL",
+      "company": "Pakistan Services Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "REGAL",
+      "company": "Regal Ceramics Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SDOT",
+      "company": "Sadoon Textile Industries Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SFAT",
+      "company": "Safa Textiles Ltd",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "SURAJ",
+      "company": "Suraj Ghee Industries Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "TAJT",
+      "company": "Taj Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "USMT",
+      "company": "Usman Textile Mills Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ZELP",
+      "company": "Zeal Pak Cement Factory Limited",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FCONM",
+      "company": "First Constellation Modaraba",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "FIM",
+      "company": "First Investec Modaraba",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UCAPM",
+      "company": "Unicap Modaraba",
+      "purificationRatio": null,
+      "shariahStatus": "No Shariah Opinion",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "ACIETF",
+      "company": "Alfalah Consumer Index (ETF)",
+      "purificationRatio": null,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSGBETF",
+      "company": "JS Global Banking Tradeable ETF",
+      "purificationRatio": null,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "JSMFETF",
+      "company": "JS Momentum Factor Exchange Traded Fund",
+      "purificationRatio": null,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MIIETF",
+      "company": "Mahaana Islamic Index ETF",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "MZNPETF",
+      "company": "Meezan Pakistan ETF",
+      "purificationRatio": null,
+      "shariahStatus": "Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NBPGETF",
+      "company": "NBP Pakistan Growth ETF",
+      "purificationRatio": null,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "NITGETF",
+      "company": "NIT Pakistan Gateway ETF",
+      "purificationRatio": null,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    },
+    {
+      "ticker": "UBLPETF",
+      "company": "UBL Pakistan Enterprise ETF",
+      "purificationRatio": null,
+      "shariahStatus": "Non-Compliant",
+      "shariahRating": null,
+      "indexConstituent": false
+    }
+  ]
+}
